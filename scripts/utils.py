@@ -4,7 +4,7 @@ import re
 import zipfile
 from pathlib import Path
 
-import httpx
+import httpx2
 import pandas as pd
 
 from scripts.models import OntologyTerm
@@ -189,7 +189,7 @@ def search_ols_term(
     headers = {"Accept": "application/json"}
 
     try:
-        response = httpx.get(
+        response = httpx2.get(
             url,
             params=params,
             headers=headers,

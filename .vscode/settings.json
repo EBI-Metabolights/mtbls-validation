@@ -1,5 +1,7 @@
 {
-  "opa.roots": ["${workspaceFolder}/validation"],
+  "opa.roots": [
+    "${workspaceFolder}/validation"
+  ],
   "opa.bundleMode": false,
   "opa.strictMode": true,
   "opa.schema": "${workspaceFolder}/validation/schemas",
@@ -23,7 +25,9 @@
   "python-envs.defaultEnvManager": "ms-python.python:uv",
   "python-envs.defaultPackageManager": "ms-python.python:uv",
   "regoTest.policyTestDir": "validation",
-  "regoTest.testFilePatterns": ["**/*_test/*_test.rego"],
+  "regoTest.testFilePatterns": [
+    "**/*_test/*_test.rego"
+  ],
   "files.autoSave": "afterDelay",
   "debugpy.showPythonInlineValues": true,
   "[python]": {
@@ -34,5 +38,12 @@
     }
   },
   "ruff.enable": true,
-  "ruff.lint.enable": true
+  "ruff.lint.enable": true,
+  "python-envs.pythonProjects": [
+    {
+      "path": ".",
+      "envManager": "ms-python.python:venv",
+      "packageManager": "ms-python.python:pip"
+    }
+  ]
 }

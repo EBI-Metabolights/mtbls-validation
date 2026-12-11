@@ -9149,6 +9149,65 @@
                 "unexpectedTerms": []
             }
         ],
+        "Characteristics[biosample accession number]": [
+            {
+                "ruleName": "Characteristics[biosample accession number]-01",
+                "fieldName": "Characteristics[biosample accession number]",
+                "ontologies": [
+                    "BioSamples",
+                    "BioSample"
+                ],
+                "allowedParentOntologyTerms": null,
+                "description": "",
+                "selectionCriteria": {
+                    "isaFileType": "sample",
+                    "studyCreatedAtOrAfter": null,
+                    "studyCreatedBefore": null,
+                    "studyCategoryFilter": null,
+                    "templateVersionFilter": null,
+                    "isaFileTemplateNameFilter": null,
+                    "linkedFieldAndValueFilter": null
+                },
+                "termEnforcementLevel": "required",
+                "unexpectedTermEnforcementLevel": "not-applicable",
+                "validationType": "ontology-term-in-selected-ontologies",
+                "constraints": {},
+                "defaultValue": null,
+                "allowedMissingOntologyTerms": [
+                    {
+                        "term": "Not Applicable",
+                        "termAccessionNumber": "http://purl.obolibrary.org/obo/NCIT_C48660",
+                        "termSourceRef": "NCIT"
+                    },
+                    {
+                        "term": "",
+                        "termAccessionNumber": "",
+                        "termSourceRef": ""
+                    }
+                ],
+                "allowedOtherSources": [
+                    {
+                        "sourceLabel": "BioSamples",
+                        "accessionPrefix": "https://wwwdev.ebi.ac.uk/biosamples/samples/"
+                    },
+                    {
+                        "sourceLabel": "BioSamples",
+                        "accessionPrefix": "https://www.ebi.ac.uk/biosamples/samples/"
+                    },
+                    {
+                        "sourceLabel": "BioSample",
+                        "accessionPrefix": "https://www.ncbi.nlm.nih.gov/biosample/"
+                    },
+                    {
+                        "sourceLabel": "BioSample",
+                        "accessionPrefix": "https://ddbj.nig.ac.jp/search/entry/biosample/"
+                    }
+                ],
+                "allowedPlaceholders": [],
+                "terms": [],
+                "unexpectedTerms": []
+            }
+        ],
         "__default_characteristic__": [
             {
                 "ruleName": "default-sample-characteristic-rule-01",
