@@ -75,8 +75,8 @@
                     "termSourceRef": "NCBITaxon"
                 },
                 {
-                    "term": "sea water",
-                    "termAccessionNumber": "http://purl.obolibrary.org/obo/ENVO_00002149",
+                    "term": "seawater",
+                    "termAccessionNumber": "http://purl.obolibrary.org/obo/ENVO_01001964",
                     "termSourceRef": "ENVO"
                 },
                 {
@@ -199,8 +199,8 @@
                     "termSourceRef": "NCBITaxon"
                 },
                 {
-                    "term": "sea water",
-                    "termAccessionNumber": "http://purl.obolibrary.org/obo/ENVO_00002149",
+                    "term": "seawater",
+                    "termAccessionNumber": "http://purl.obolibrary.org/obo/ENVO_01001964",
                     "termSourceRef": "ENVO"
                 },
                 {
@@ -210,8 +210,8 @@
                 },
                 {
                     "term": "reference compound",
-                    "termAccessionNumber": "http://purl.obolibrary.org/obo/MSIO_0000023",
-                    "termSourceRef": "MSIO"
+                    "termAccessionNumber": "http://purl.obolibrary.org/obo/CHEBI_747204",
+                    "termSourceRef": "CHEBI"
                 }
             ],
             "unexpectedTerms": [

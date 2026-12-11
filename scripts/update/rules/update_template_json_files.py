@@ -5,7 +5,7 @@ from collections import OrderedDict
 from pathlib import Path
 from typing import Any
 
-import httpx
+import httpx2
 import jsonschema
 from pydantic import BaseModel
 
@@ -186,7 +186,7 @@ def fetch_ols_ontologies() -> None | OntologySourceReferences:
     url = "https://www.ebi.ac.uk/ols4/api/ontologies"
     refs = OntologySourceReferences()
     try:
-        response = httpx.get(url, params=params, headers=headers)
+        response = httpx2.get(url, params=params, headers=headers)
         json_data = response.json()
         ontologies = json_data.get("_embedded", {}).get("ontologies")
         ontology_configs = [x.get("config", {}) for x in ontologies]

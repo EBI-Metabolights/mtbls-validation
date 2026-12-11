@@ -1,3 +1,16 @@
+## v2.3.1 (2026-11-18)
+
+### Fix
+
+- inconsistent version
+
+## v2.3.0 (2026-11-18)
+
+### Fix
+
+- sample sheet default
+- configuration switched to MHD legacy
+
 ## v2.0.2 (2026-10-15)
 
 ### Fix
@@ -12,10 +25,6 @@
 
 ## v2.0.0 (2026-10-12)
 
-### Feat
-
-- new validation rule to check and find all unreferenced/ unexpected files in study folder
-
 ### Fix
 
 - update control lists and configuration
@@ -26,6 +35,22 @@
 - new validation rules check that files contain db study id
 - check db study id and investigation file study
 - submitter affiliation check
+- configuration update
+
+## v2.2.2 (2026-10-15)
+
+### Fix
+
+- **missing-version-ci**: version information is not managed by cicd.
+
+## v2.2.1 (2026-10-15)
+
+### Feat
+
+- new validation rule to check and find all unreferenced/ unexpected files in study folder
+
+### Fix
+
 - update created_at timestamps and enhance assay validation rules
 - update version numbers and descriptions in JSON and markdown files
 - update description for retention_time column in MS.json and all_templates.json
